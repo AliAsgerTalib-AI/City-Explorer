@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>City Explorer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <main class="container">
+        <header>
+            <h1>City Explorer</h1>
+            <p>Discover the world, one city at a time.</p>
+        </header>
+
+        <section class="glass-panel">
+            <form id="explorer-form">
+                <div class="input-group">
+                    <label for="city">City Name</label>
+                    <input type="text" id="city" name="city" placeholder="e.g. Tokyo" required>
+                </div>
+                
+                <div class="input-group">
+                    <label for="country">Country (Optional)</label>
+                    <input type="text" id="country" name="country" placeholder="e.g. Japan">
+                </div>
+
+                <button type="submit" id="explore-btn">
+                    <span class="btn-text">Explore</span>
+                    <div class="loader hidden"></div>
+                </button>
+            </form>
+        </section>
+
+        <section id="result-section" class="glass-panel hidden">
+            <h2>Exploration Results</h2>
+            <div id="result-content" class="markdown-body">
+                <!-- Results will be injected here -->
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
